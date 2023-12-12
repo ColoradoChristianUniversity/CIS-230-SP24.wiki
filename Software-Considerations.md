@@ -1,0 +1,10 @@
+1. Performance
+1. Scalability
+1. Accessibility
+1. Localization
+1. Globalization
+1. Observable
+1. Resilience 
+1. Sustainability
+1. Compliance
+1. Security
