@@ -1,5 +1,17 @@
 # Vocabulary
 
+## Syntax Rules
+
+ - Human-readable
+ - Computer-readable
+ - Case sensitivity
+ - Statement ends
+ - Whitespace
+ - Indentation
+ - Comments
+ - Keywords
+ - Compiled/Interpreted
+
 ## .NET Concepts
 1.	Common Language Specification (CLS)
 2.	Common Language Runtime (CLR)
