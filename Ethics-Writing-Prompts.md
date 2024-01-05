@@ -1,16 +1,16 @@
-# Ethics instructions
+This is an important assignment. Many scenarios mentioned here are variations from my own career. As I have discussed this part of the course with colleagues and other professional developers, this is an exciting part. Programmers really do deal with a lot of crazy situations where they must make real life ethical and moral decisions on the fly. Use this time to think through your own goals in a professional setting and what you would want to do to establish your own reputation and maintain it.
 
-This is an important assignment. Many of the scenarios mentioned here are variations from my own career. As I have discussed this part of the course with colleages and other professional developers, this is exciting. Programmers really do deal with a lot of crazy situations where they have to make real life ethical and moral decisions on the fly. Use this time to think through your own goals in a professional setting and what you would want to do to establish your own reputation and maintain it.
+A note about your responses. Most students tend to be near-Nazis in their responses, which is to say they are very strict with the rules and gladly punish people for their mistakes. The next largest group are those that let anything go, making their responses sound more like Sunday School answers than practical and thoughtful responses. The truth is each of those has a place. But I challenge you to think of a third (or even fourth) response that 
 
 ---
 
-**To complete this assignment you must:**
+**To complete this assignment, you must:**
 
 1. Read and consider the Situation summary.
-    * Brainstorm possible responses
+    * Brainstorm responses
     * Let yourself be creative
 
-1. Document **THREE** possible responses
+1. Document **THREE** reasonable responses
 
     * Each response should include Pros & Cons
     * Each response should include a Script or Dialog
