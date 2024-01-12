@@ -2,4 +2,4 @@
 
 |Student|GitHub|
 |-|-|
-|Israel M.|IDMunguia|
+|Diego M.|IDMunguia|
