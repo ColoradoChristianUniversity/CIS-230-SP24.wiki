@@ -30,7 +30,7 @@ The easiest way and recommended way to write your answer is through the web-base
 2. Create a new file for your assignment.
    * Name it like: `/Ethics/YourName/Week01.md`.
    * Write your essay in [Markdown](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github)
-3. When you are finished, commit your changes & push your branch.
+3. When you are finished, commit your changes & push your branch up to GitHub so you can create a Pull Request.
    * Remember, you can commit and push as many times as you need to.
 4. Create a new Pull Request to merge your new branch into Main. 
     * Name it like: `Week 01 Ethics, Jerry Nixon`.
