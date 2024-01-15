@@ -26,14 +26,14 @@ This assignment is important. Many scenarios are variations from my own career. 
 The easiest way and recommended way to write your answer is through the web-based version of Visual Studio Code. To do this, navigate to the classroom repository and hit the period (`.`) key to launch VS Code in your browser. 
 
 1. Ensure you create a brand new branch.
-    * Name your Branch like this: `Week 01 Ethics, Jerry Nixon`.
+    * Name it like: `Week 01 Ethics, Jerry Nixon`.
 2. Create a new file for your assignment.
-   * Name your File like this: `/Ethics/YourName/Week01.md`.
+   * Name it like: `/Ethics/YourName/Week01.md`.
    * Write your essay in [Markdown](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github)
 3. When you are finished, commit your changes & push your branch.
    * Remember, you can commit and push as many times as you need to.
 4. Create a new Pull Request to merge your new branch into Main. 
-    * Name your Pull Request like this: `Week 01 Ethics, Jerry Nixon`.
+    * Name it like: `Week 01 Ethics, Jerry Nixon`.
 
 **Please note**: I will not accept emailed assignments.
 
