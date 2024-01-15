@@ -1,6 +1,6 @@
 This assignment is important. Many scenarios are variations from my own career. Discussing this with colleagues, these questions are an exciting part of the course. Programmers really do deal with crazy situations. You will be asked to make real life ethical decisions on the fly. Use this time to think through your own goals in a professional setting and what you would want to do to establish your own reputation and maintain it.
 
-A note about your responses. Many students tend to be near-Nazis in their responses, which is to say they are very strict in their responses. The other half let anything go, making their responses sound more like Sunday School answers than thoughtful responses. Neither is really wrong, per se. But I challenge you to think of a third (or even fourth) alternative. 
+> A note about your responses. Many students tend to be near-Nazis in their responses, which is to say they are very strict in their responses. The other half let anything go, making their responses sound more like Sunday School answers than thoughtful responses. Neither is really wrong, per se. But I challenge you to think of a third (or even fourth) alternative. 
 
 ---
 
@@ -36,18 +36,6 @@ The easiest way and recommended way to write your answer is through the web-base
     * Name your Pull Request like this: `Week 01 Ethics, Jerry Nixon`.
 
 **Please note**: I will not accept emailed assignments.
-
-**An example of a pro/con table:**
-
-| 🟢 Pros | 🔴 Cons |
-|-|-|
-| This is Pro one and this is the extra information | This is Con one and this is the extra information |
-| This is Pro two and this is the extra information | This is Con two and this is the extra information |
-| This is Pro three and this is the extra information | This is Con three and this is the extra information |
-|  | This is Con four, there are more cons in this table! |
-
-[Markdown Table Documentation](https://www.pluralsight.com/guides/working-tables-github-markdown)
-
 
 # Ethical situations
 
@@ -100,13 +88,29 @@ A junior engineer at your company, leveraging advanced Artificial Intelligence, 
 While working on an engineering team, you mentor a teammate for 6 months to no avail, he is just not catching on. You learn he up for a raise as company leadership has mistakenly given him sole credit for work you have done together. What are three possible responses? What do you do?
 
 ## Week 10
+
+**Please note the change in requirements for this assignment. Pro/Con lists should be formatted in tables, on in lists. Here is an example I should see in your answers from this point forward.**
+
+| 🟢 Pros | 🔴 Cons |
+|-|-|
+| This is Pro one and this is the extra information | This is Con one and this is the extra information |
+| This is Pro two and this is the extra information | This is Con two and this is the extra information |
+| This is Pro three and this is the extra information | This is Con three and this is the extra information |
+|  | This is Con four, there are more cons in this table! |
+
+[Markdown Table Documentation](https://www.pluralsight.com/guides/working-tables-github-markdown)
+
 While writing some code Saturday night, you realize you have introduced a crippling bug that breaks the entire system. As a Christian, you have politely requested no deadlines, meetings or work ever occur on Sunday. What are three possible responses? What do you do?
 
 ## Week 11
 While working for the government, you are asked to solve a seemingly impossible problem in 2 months. You find a third-party software that can do it, but procurement takes 6 months at a minimum. What are three possible responses? What do you do?
 
 ## Week 12
-While working your dream job for a major engineering firm, you get an email from HR: immediately put your preferred pronouns in your email signature and show up this Thursday with a rainbow pin to help celebrate diversity. What are three possible responses? What do you do?
+While working your dream job for a major engineering firm, you get an email from HR: immediately put your "preferred pronouns" in your email signature and show up this Thursday with a 🌈 rainbow pin to help celebrate diversity and inclusion. What are three possible responses? What do you do?
+
+**Remember:**
+1. Include scripture.
+2. Include any personal experience/wisdom.
 
 ## Week 13
 While volunteering to help with computers at your church, you are given access to giving records. Because of your work, you unexpectedly discover your senior pastor does not give anything to your church. What are three possible responses? What do you do?
