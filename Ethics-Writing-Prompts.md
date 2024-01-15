@@ -1,37 +1,57 @@
-This is an important assignment. Many scenarios mentioned here are variations from my own career. As I have discussed this part of the course with colleagues and other professional developers, this is an exciting part. Programmers really do deal with a lot of crazy situations where they must make real life ethical and moral decisions on the fly. Use this time to think through your own goals in a professional setting and what you would want to do to establish your own reputation and maintain it.
+This assignment is important. Many scenarios are variations from my own career. Discussing this with colleagues, these questions are an exciting part of the course. Programmers really do deal with crazy situations. You will be asked to make real life ethical decisions on the fly. Use this time to think through your own goals in a professional setting and what you would want to do to establish your own reputation and maintain it.
 
-A note about your responses. Most students tend to be near-Nazis in their responses, which is to say they are very strict with the rules and gladly punish people for their mistakes. The next largest group are those that let anything go, making their responses sound more like Sunday School answers than practical and thoughtful responses. The truth is each of those has a place. But I challenge you to think of a third (or even fourth) response that 
+A note about your responses. Many students tend to be near-Nazis in their responses, which is to say they are very strict in their responses. The other half let anything go, making their responses sound more like Sunday School answers than thoughtful responses. Neither is really wrong, per se. But I challenge you to think of a third (or even fourth) alternative. 
 
 ---
 
-**To complete this assignment, you must:**
+## Formatting your answers.
 
-1. Read and consider the Situation summary.
-    * Brainstorm responses
-    * Let yourself be creative
+1. You must have **THREE** reasonable responses to every situation.
 
-1. Document **THREE** reasonable responses
-
-    * Each response should include Pros & Cons
-    * Each response should include a Script or Dialog
-    * Each response should include Bible references
-    * Each response should include a First Principle
+    * Each response should include a list of Pros & Cons.
+    * Each response should include a brief Script or Dialog.
+    * Each response should include at least one Biblical reference.
+    * Each response should include some First Principle guiding you.
         * Is there an example of this you have seen?
         * Is there a warning you want to mention?
         * Is this a hill you would die on?
 
-1. Indicate your choice in the conclusion & why
+1. You must indicate your personal choice & explain why.
 
-    * Your response should indicate your reasoning
-    * Your response should indicate the outcome you would expect
+    * Your response should indicate your reasoning.
+    * Your response should indicate the outcome you would expect.
 
-1. Write your essay in [Markdown](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github)
+## Turning in your assignment.
 
-1. Turn in your work
+The easiest way and recommended way to write your answer is through the web-based version of Visual Studio Code. To do this, navigate to the classroom repository and hit the period (`.`) key to launch VS Code in your browser. 
+
+1. Ensure you create a brand new branch.
+    * Name your Branch like this: `Week 01 Ethics, Jerry Nixon`.
+2. Create a new file for your assignment.
+   * Name your File like this: `/Ethics/YourName/Week01.md`.
+   * Write your essay in [Markdown](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github)
+3. When you are finished, commit your changes & push your branch.
+   * Remember, you can commit and push as many times as you need to.
+4. Create a new Pull Request to merge your new branch into Main. 
+    * Name your Pull Request like this: `Week 01 Ethics, Jerry Nixon`.
+
+**Please note**: I will not accept emailed assignments.
+
+**An example of a pro/con table:**
+
+| 🟢 Pros | 🔴 Cons |
+|-|-|
+| This is Pro one and this is the extra information | This is Con one and this is the extra information |
+| This is Pro two and this is the extra information | This is Con two and this is the extra information |
+| This is Pro three and this is the extra information | This is Con three and this is the extra information |
+|  | This is Con four, there are more cons in this table! |
+
+[Markdown Table Documentation](https://www.pluralsight.com/guides/working-tables-github-markdown)
+
 
 # Ethical situations
 
-## Practice (see [sample response](https://github.com/ColoradoChristianUniversity/CIS-230-01-SP23/wiki/Engineering-Ethics-%7C-Sample-Response))
+## Practice (see [sample response](https://github.com/ColoradoChristianUniversity/CIS-230-SP24/wiki/Sample-Ethics-Response))
 Note: I have created a sample response to the extra question below. You can use it as an example you can copy but please feel free to use whatever format you need to get your thoughts across. 
 
 **Practice situation**
@@ -71,10 +91,10 @@ Just a week or two into class, one of your students submits an assignment that i
 ## Week 6
 **This week is different**
 
-🤷‍♂️ The [root of this site](https://github.com/ColoradoChristianUniversity/CIS-230-01-SP24) has the ethics write-up of everyone in class. You can go there, and you can browse and read anyone's essays. Looking back on the first 5 week's prompts, choose the one that resonated with you most. Pick two other students in class and read their options and their choices. In this week's essay, summarize each with a simple bullet list and pretend THEIR CHOICES are the only choices (don't go back and revisit your essay for the prompt). Given their choices, which would YOU choose? Do you agree with the authors? Explain why or why not. Do you want to include a third essay? That's up to you.
+🤷‍♂️ The [root of this site](https://github.com/ColoradoChristianUniversity/CIS-230-01-SP24) has the ethics write-up of everyone in class. You can go there, and you can browse and read anyone's essays. Looking back on the first 5 week's prompts, choose the one that resonated with you most. Pick two other students in class and read their options and their choices. In this week's essay, summarize each of those responses with a simple bullet list in your own file and then pretend THEIR CHOICES are the only choices you have (don't go back and revisit your essay for the prompt). Given their choices only, which would YOU choose? Do you agree with the authors? Explain why or why not. 
 
 ## Week 7
-None!
+A junior engineer at your company, leveraging advanced Artificial Intelligence, has completed a critical software project well ahead of schedule. The AI has written almost the entire application, raising questions about the engineer's understanding of the project's intricacies. Despite this, the company's management, impressed by the speedy delivery, is planning to integrate this AI-generated software into major systems immediately. You are concerned but you are also friends with this junior developer. What are three possible responses? What do you do?
 
 ## Week 8
 While working on an engineering team, you mentor a teammate for 6 months to no avail, he is just not catching on. You learn he up for a raise as company leadership has mistakenly given him sole credit for work you have done together. What are three possible responses? What do you do?
@@ -89,21 +109,7 @@ While working for the government, you are asked to solve a seemingly impossible 
 While working your dream job for a major engineering firm, you get an email from HR: immediately put your preferred pronouns in your email signature and show up this Thursday with a rainbow pin to help celebrate diversity. What are three possible responses? What do you do?
 
 ## Week 13
-
-**Read the changed requirements after the prompt!**
-
 While volunteering to help with computers at your church, you are given access to giving records. Because of your work, you unexpectedly discover your senior pastor does not give anything to your church. What are three possible responses? What do you do?
-
-`Changes`: From now on, always include a Pros and Cons section, but when you do, put it in a table instead of in a list. Like this:
-
-| 🟢 Pros | 🔴 Cons |
-|-|-|
-| This is Pro one and this is the extra information | This is Con one and this is the extra information |
-| This is Pro two and this is the extra information | This is Con two and this is the extra information |
-| This is Pro three and this is the extra information | This is Con three and this is the extra information |
-|  | This is Con four, there are more cons in this table! |
-
-[Markdown Table Documentation](https://www.pluralsight.com/guides/working-tables-github-markdown)
 
 ## Week 14
 You are part of a development team for a software company creating a machine learning tool that can identify subtle items in large data sets. The government agency funding this tool plans to use it to identify religious references in public places that have gone unnoticed for years until put under the scrutiny of your tool. They hope to stall religious conflict by removing whatever your tool identifies through strict regulation to better secularize public places. You are excited about the success of a tool you have worked hard to perfect for years. The product manager speculates it could potentially be licensed to foreign governments in the future wanting to accomplish similar goals. However, you also have misgivings. What are three possible responses? What do you do?
