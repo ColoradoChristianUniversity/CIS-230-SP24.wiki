@@ -1,8 +1,12 @@
 This assignment is important. Many scenarios are variations from my own career. Discussing this with colleagues, these questions are an exciting part of the course. Programmers really do deal with crazy situations. You will be asked to make real life ethical decisions on the fly. Use this time to think through your own goals in a professional setting and what you would want to do to establish your own reputation and maintain it.
 
-> A note about your responses. Many students tend to be near-Nazis in their responses, which is to say they are very strict in their responses. The other half let anything go, making their responses sound more like Sunday School answers than thoughtful responses. Neither is really wrong, per se. But I challenge you to think of a third (or even fourth) alternative. 
+### ⚠️ Thoughtfulness. ##
 
----
+A note about your responses. Many students tend to be near-Nazis in their responses, which is to say they are very strict in their responses. The other half let anything go, making their responses sound more like Sunday School answers than thoughtful responses. Neither is really wrong, per se. But I challenge you to think of a third (or even fourth) alternative. 
+
+### ⚠️ Spelling errors. ##
+
+Every spelling error incurs a significant deduction. Maybe you want to write your responses in Microsoft Word first, then copy and paste them into markdown? Perhaps you want to install the [Microsoft Editor](https://chromewebstore.google.com/detail/microsoft-editor-spelling/gpaiobkfhnonedkhhfjpmhdalgeoebfa?pli=1) extension in your browser to check for spelling and grammar. Whatever approach you choose is fine. But responses riddled with errors will not receive high marks, regardless of the quality of their content. This problem is far too easy for you to solve for me to make an exception. 
 
 ## Formatting your answers.
 
@@ -30,10 +34,14 @@ The easiest way and recommended way to write your answer is through the web-base
 2. Create a new file for your assignment.
    * Name it like: `/Ethics/YourName/Week01.md`.
    * Write your essay in [Markdown](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github)
-3. When you are finished, commit your changes & push your branch up to GitHub so you can create a Pull Request.
+3. When you are finished, commit your changes & push your branch up to GitHub.
    * Remember, you can commit and push as many times as you need to.
 4. Create a new Pull Request to merge your new branch into Main. 
     * Name it like: `Week 01 Ethics, Jerry Nixon`.
+5. The link to your Pull Request is what you turn in.
+    * Do not turn in the text itself.
+    * Do not turn in a link to the markdown file.
+    * Do not use any repository other than the class repo.
 
 **Please note**: I will not accept emailed assignments.
 
