@@ -1,6 +1,6 @@
 # Question
 
-While reviewing the code of a colleague you recognize several blocks of code that are almost identical to a well-known open-source repository. This is the same teammate who helped get you hired 3 months ago. What are three possible responses? What do you do? TEST
+While reviewing the code of a colleague you recognize several blocks of code that are almost identical to a well-known open-source repository. This is the same teammate who helped get you hired 3 months ago. What are three possible responses? What do you do? 
 
 # Answer
 
