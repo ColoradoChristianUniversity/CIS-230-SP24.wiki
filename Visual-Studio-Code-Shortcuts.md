@@ -19,9 +19,11 @@
 1.	`ctrl + +`: Zoom In
 1.	`ctrl + -`: Zoom Out
 1.	`ctrl + \`: Split Editor
+1.	`alt + \`: Invoke Copilot Inline
 1.	`ctrl + /`: Toggle Line Comment
 1.	`ctrl + k + s`: Keyboard Shortcuts
 1.	`shift + alt + f`: Format Document
+1.	`shift + alt + Mouse`: Vertical Selection
 1.	`alt + click`: Insert Cursor
 1.	`F2`: Rename Symbol
 1.	`F3`: Find Next
