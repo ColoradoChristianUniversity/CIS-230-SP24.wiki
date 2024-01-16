@@ -27,6 +27,8 @@ Every spelling error incurs a significant deduction. Maybe you want to write you
 
 ## Turning in your assignment.
 
+Here's a helpful video: https://youtu.be/HfVqlmCHegA
+
 The easiest way and recommended way to write your answer is through the web-based version of Visual Studio Code. To do this, navigate to the classroom repository and hit the period (`.`) key to launch VS Code in your browser. 
 
 1. Ensure you create a brand new branch.
