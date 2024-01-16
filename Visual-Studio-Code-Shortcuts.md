@@ -5,6 +5,7 @@
 1.	`ctrl + .`: Quick Fix
 1.	`ctrl + f`: Find
 1.	`ctrl + h`: Replace
+1.	`ctrl + shift + i`: Ask Copilot
 1.	`ctrl + g`: Go to Line
 1.	`ctrl + p`: Quick Open
 1.	`ctrl + space`: Trigger Suggestion
