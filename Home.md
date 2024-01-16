@@ -8,3 +8,4 @@
 |Andrew Ueland|andrewueland
 |Marek Schroyer|mjs2002
 |Gabe Wassmer
+|Seth Freeman|SeFreemanCCU
