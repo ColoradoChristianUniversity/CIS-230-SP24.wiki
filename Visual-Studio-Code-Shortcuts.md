@@ -2,7 +2,7 @@
 
 1.	`.` (in GitHub) Opens web-based VS Code within a browser
 1.	`ctrl + ,`: Open User Settings 
-1.	`ctrl + .`: Quick Fix
+1.	`ctrl + .`: Quick Fix (open smart tag)
 1.	`ctrl + f`: Find
 1.	`ctrl + h`: Replace
 1.	`ctrl + shift + i`: Ask Copilot
