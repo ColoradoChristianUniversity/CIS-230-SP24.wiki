@@ -7,7 +7,7 @@
 1.	`ctrl + h`: Replace
 1.	`ctrl + shift + i`: Ask Copilot
 1.	`ctrl + g`: Go to Line
-1.	`ctrl + p`: Quick Open
+1.	`ctrl + p`: Quick Open (existing file)
 1.	`ctrl + space`: Trigger Suggestion
 1.	`ctrl + shift + p`: Command Palette
 1.	`ctrl + b`: Toggle Sidebar
