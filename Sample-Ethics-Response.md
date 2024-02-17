@@ -89,7 +89,7 @@ It is important to handle issues in a professional manner and to work with other
 
 It is important to stand up for what is right, and to ensure that proper steps are taken to address the use of open-source code to protect the rights of the code's authors and the integrity of the open-source community.
 
-## Conclusion
+## Excursus
 
 Okay, so let me break it down, the ethical dilemma here is that my colleague is using code from an open-source repository without permission or proper attribution. This is a problem because it's not cool to just take someone else's work and claim it as your own, you know? Like, imagine if someone took your homework and passed it off as their own - that would suck.
 
