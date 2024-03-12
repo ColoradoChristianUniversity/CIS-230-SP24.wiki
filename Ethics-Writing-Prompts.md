@@ -97,7 +97,7 @@ A junior engineer at your company, leveraging advanced Artificial Intelligence, 
 ## Week 8
 While working on an engineering team, you mentor a teammate for 6 months to no avail, he is just not catching on. You learn he up for a raise as company leadership has mistakenly given him sole credit for work you have done together. What are three possible responses? What do you do?
 
-## Week 10
+## Week 9
 
 **Please note the change in requirements for this assignment. Pro/Con lists should be formatted in tables, on in lists. Here is an example I should see in your answers from this point forward.**
 
