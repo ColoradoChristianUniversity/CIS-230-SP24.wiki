@@ -112,6 +112,9 @@ While working on an engineering team, you mentor a teammate for 6 months to no a
 
 While writing some code Saturday night, you realize you have introduced a crippling bug that breaks the entire system. As a Christian, you have politely requested no deadlines, meetings or work ever occur on Sunday. What are three possible responses? What do you do?
 
+## Week 10
+Skip this week for midterms.
+
 ## Week 11
 While working for the government, you are asked to solve a seemingly impossible problem in 2 months. You find a third-party software that can do it, but procurement takes 6 months at a minimum. What are three possible responses? What do you do?
 
