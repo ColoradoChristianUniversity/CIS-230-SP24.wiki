@@ -4,6 +4,8 @@ This assignment is important. Many scenarios are variations from my own career. 
 
 A note about your responses. Many students tend to be near-Nazis in their responses, which is to say they are very strict in their responses. The other half let anything go, making their responses sound more like Sunday School answers than thoughtful responses. Neither is really wrong, per se. But I challenge you to think of a third (or even fourth) alternative. 
 
+![image](https://github.com/ColoradoChristianUniversity/CIS-230-SP24/assets/1749983/9e606618-3549-4529-844f-6500f42b5f22)
+
 ### ⚠️ Spelling errors. ##
 
 Every spelling error incurs a significant deduction. Maybe you want to write your responses in Microsoft Word first, then copy and paste them into markdown? Perhaps you want to install the [Microsoft Editor](https://chromewebstore.google.com/detail/microsoft-editor-spelling/gpaiobkfhnonedkhhfjpmhdalgeoebfa?pli=1) extension in your browser to check for spelling and grammar. Whatever approach you choose is fine. But responses riddled with errors will not receive high marks, regardless of the quality of their content. This problem is far too easy for you to solve for me to make an exception. 
