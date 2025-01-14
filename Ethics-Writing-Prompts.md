@@ -51,7 +51,7 @@ The easiest way and recommended way to write your answer is through the web-base
 
 # Ethical situations
 
-## Practice (see [sample response](https://github.com/ColoradoChristianUniversity/CIS-230-SP24/wiki/Sample-Ethics-Response))
+## Practice (see [sample response](https://github.com/ColoradoChristianUniversity/CIS-230-SP25/wiki/Sample-Ethics-Response))
 Note: I have created a sample response to the extra question below. You can use it as an example you can copy but please feel free to use whatever format you need to get your thoughts across. 
 
 **Practice situation**
